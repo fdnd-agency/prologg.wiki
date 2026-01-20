@@ -4,5 +4,8 @@ This project focuses on addressing labor exploitation and digital illiteracy. Us
 We developed a prototype for a data app that enables workers to record and visualize their working conditions to collect evidence providing proof of labor exploitation and modern slavery.
  
 The findings of the project so far, demonstrate that digital tools and data literacy are essential for improving working conditions and combating exploitation. Inclusive and empathetic approaches are needed to bridge the digital divide.
+
+**Challenge**
+Build a web platform helping workers addressing labor exploitation?
  
-Want to learn more about how we can empower vulnerable groups? Contact me at: https://www.linkedin.com/in/frankkloos/
+Product Owner: Frank Kloos
