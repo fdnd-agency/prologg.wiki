@@ -1,146 +1,93 @@
-# Retrospective Notes
+<html><head></head><body><h1>Retrospective Notes</h1>
+<hr>
+<h2>Positive and True (#122)</h2>
+<h3>Ravi</h3>
+<p><strong>What have you done really well in the last iteration?</strong>
+Testing the contact page was a lot of work, but I'm proud that it's finally completed.</p>
+<p><strong>What is something that made you happy?</strong>
+Successfully carrying out and processing all the tests — it was a big effort and it paid off.</p>
+<p><strong>What made you happy yesterday?</strong>
+The sprint review was valuable because it gave us much more clarity on our priorities and where we should be focusing our energy.</p>
+<hr>
+<h3>Leon</h3>
+<p><strong>What have you done really well in the last iteration?</strong>
+Both the design and the coding work came together well this sprint.</p>
+<p><strong>What is something that made you happy?</strong>
+Seeing the Help Others page looking polished and well-designed was a great feeling.</p>
+<p><strong>What made you happy yesterday?</strong>
+The sprint review was eye-opening — we now have a clearer picture of what truly matters and where to direct our efforts going forward.</p>
+<hr>
+<h3>Alia</h3>
+<p><strong>What have you done last iteration?</strong>
+Working on the pipeline — it was an interesting challenge to figure out and build.</p>
+<p><strong>What is something that made you happy?</strong>
+Having a day off gave me the chance to rest and recharge properly.</p>
+<p><strong>What made you happy yesterday?</strong>
+The sprint review brought a lot of clarity. It was helpful to align on what's most important and where the team needs to focus next.</p>
+<hr>
+<h2>Movie Critics (#110)</h2>
 
-## Positive and true (#122)
-
-### Ravi – 
-
-**What have you done really well in the last iteration?**  
-- het testen van de contact pagina was veel werken, maar ben blij dat het nu klaar is
-
-**What is something that made you happy?**
-- Dat ik de testen heb uitgevoerd en verwerkt heb, het was vele werk
-
-**What is something that made you happy yesterday?
-- De sprint review was heel belangrijk omdat we nu meer duidelijkheid hebben op wat heel belangrijk is, en waar we ons op moeten focussen.
-
-### Leon – 
-
-**What have you done really well in the last iteration?**  
-- Het designen en coderen.
-
-**What is something that made you happy?**
-- Ik vindt het design er mooi uitzien van de help others page.
-
-**What is something that made you happy yesterday?
-- - De sprint review was heel belangrijk omdat we nu meer duidelijkheid hebben op wat heel belangrijk is, en waar we ons op moeten focussen.
-
-
-### Alia – 
-
-**What did you do last iteration?**  
-- Werken aan de pipeline. het wat interessant en leuk om uit te werken
-
-**What is something that made you happy?**
-- Er was een vrije dag, zo kon ik wat rusten
-
-**What is something that made you happy yesterday?
-- - De sprint review was heel belangrijk omdat we nu meer duidelijkheid hebben op wat heel belangrijk is, en waar we ons op moeten focussen.
-
-
-## Movie critics (#110)
-
-What was the genre of the movie (e.g. horror, drama, ...)?
-- Alia: Explorative
-- Ravi: Scientific
-- Leon: Fantasy
-
-What was the (central) theme? Describe in 2-3 words.
-- Alia:
-- Ravi: 
-- Leon: 
+  | Alia | Ravi | Leon
+-- | -- | -- | --
+Genre | Explorative | Scientific | Fantasy
+Central theme | — | — | —
+Big twist | The design and direction of the assignment changed completely. | The new design shifted the entire course of the project. | Everything we were working toward suddenly changed direction.
+Ending | Open ending — we don't yet know how we'll approach the new direction. | Open ending — there's still uncertainty about how to move forward. | A drawn-out ending — there wasn't a whole lot to wrap up at the close.
+Personal highlight | Getting the pipeline tasks fully done. | Completing all the testing work. | The hackathon — it was fun and refreshing.
+Recommend to a colleague? | No — I'd prefer having a clear direction from the start. | No — getting aligned on the brief upfront would have saved a lot of back-and-forth. | No — a clearer brief from the beginning would make the whole experience more enjoyable.
 
 
-Was there a big twist (e.g. a bad guy)?
-- Alia: nieuwe design en richting van opdracht helemaal veranderd
-- Ravi: nieuwe design en richting van opdracht helemaal veranderd
-- Leon: nieuwe design en richting van opdracht helemaal veranderd
-
-What was the ending like (e.g. happy-end, cliffhanger) and did you expect it?
-- Alia: Open einde want we weten nog niet hoe we dit gaan aanpakken
-- Ravi: Open einde want we weten nog niet hoe we dit gaan aanpakken
-- Leon: Langdurige einde want er was niet veel te doen
-
-
-What was your personal highlight?
-- Alia: Done with the tasks: pipeline
-- Ravi: Done with testing
-- Leon: De hackathon was leuk en opfissend
-
-
-Would you recommend it to a colleague?
-- Alia: Nee, Liever een directe richting hebben van te voren.
-- Ravi: Nee, Liever een directe richting hebben van te voren.
-- Leon: Nee, Liever een directe richting hebben van te voren.
-
-
-
-
-
-
-
-
-## The original 4 (#55)
-
-### Leon
-
-**What is something we did great, that we might forget if didnt benoem it**
-- Alia: We zijn flexibel om de veranderingen op te pakken die zijn onstaan tijdens de sprint review
-- Ravi: Projectboard is netjes en consistent
-- Leon: Projectboard is netjes en consistent
-
-**What did we learned**
-- Alia: het opzetten de pipeline
-- Ravi: Dat het belangrijk is dat je contact hebt met stakeholders om een beter beeld te krijgen van de opdracht
-- Leon: Het omgaan met het projectboard
-
-**Waar breken we nog steeds ons hoofd over**
-- Alia: Hoever kunnen we gaan met deze opdracht omdat we een andere richting hebben gekregen
-- Ravi: Hoe we die tracker gaan maken
-- Leon: Hoe we die tracker gaan maken
-
-
-
-## Stemmen met stippen (#49)
-
-
-### Start
-- Alia: Tussentijds vragen voor feedback van de client
-- Ravi: Advies vragen over backend zaken aan backenders in de agency
-- Leon: Starten met onderzoek naar de tracker
-
-### Voortzetten
-- Alia: We voeren goed de sprint planning uit met wat we deze sprint willen bereiken etc..
-- Ravi: We voeren goed de sprint planning uit met wat we deze sprint willen bereiken etc..
-- Leon: We voeren goed de sprint planning uit met wat we deze sprint willen bereiken etc..
-
-## Meer doen
-- Alia: Functionaliteiten implementreen die die de opdrachtgever echt vraagt in plaats van zelf bedenken
-- Ravi: Functionaliteiten implementreen die die de opdrachtgever echt vraagt in plaats van zelf bedenken
-- Leon:Functionaliteiten implementreen die die de opdrachtgever echt vraagt in plaats van zelf bedenken
-
-
-
-
-## Jij en ik (#102)
-
-### Ravi
-
-### Dank je wel
-- Alia: Goed samenwerking makkelijk in omgang
-- Ravi: goede belangrijke vragen stellen aan de opdrachtgever van Alia
-- Leon: Duidelijke uitleg van Ravi en Alia
-
-
-### Mijn actie
-- Alia: I'll celebrate small wins more, instead of always rushing to the next task.
-- Ravi: I'll time-block my day better so I'm not constantly switching between tasks.
-- Leon: I want to be a better listener in discussions and not jump in with solutions too quickly.
-
-
-
-
-
-
-
-
-
+<hr>
+<h2>The Original 4 (#55)</h2>
+<p><strong>What did we do great that we might forget if we didn't mention it?</strong></p>
+<ul>
+<li><strong>Alia:</strong> We stayed flexible and adapted well when things shifted during the sprint review.</li>
+<li><strong>Ravi:</strong> The project board is clean, well-organized, and consistently maintained.</li>
+<li><strong>Leon:</strong> Keeping the project board tidy and up to date throughout the sprint.</li>
+</ul>
+<p><strong>What did we learn?</strong></p>
+<ul>
+<li><strong>Alia:</strong> How to set up and configure the pipeline.</li>
+<li><strong>Ravi:</strong> That staying in regular contact with stakeholders leads to a much better understanding of the assignment.</li>
+<li><strong>Leon:</strong> How to work effectively with the project board.</li>
+</ul>
+<p><strong>What are we still puzzling over?</strong></p>
+<ul>
+<li><strong>Alia:</strong> How far we can take this assignment now that we've been given a new direction.</li>
+<li><strong>Ravi:</strong> How we're going to build the tracker.</li>
+<li><strong>Leon:</strong> Figuring out the best approach to developing the tracker.</li>
+</ul>
+<hr>
+<h2>Dot Voting (#49)</h2>
+<p><strong>Start doing</strong></p>
+<ul>
+<li><strong>Alia:</strong> Ask the client for feedback more regularly throughout the sprint.</li>
+<li><strong>Ravi:</strong> Reach out to backend developers at the agency for advice on backend topics.</li>
+<li><strong>Leon:</strong> Begin researching the tracker to get a better sense of what's needed.</li>
+</ul>
+<p><strong>Continue doing</strong></p>
+<ul>
+<li><strong>Alia:</strong> We run our sprint planning well — defining goals and aligning on what we want to achieve each sprint.</li>
+<li><strong>Ravi:</strong> Our sprint planning sessions are effective and structured — let's keep that up.</li>
+<li><strong>Leon:</strong> The way we approach sprint planning is working well and should continue.</li>
+</ul>
+<p><strong>Do more of</strong></p>
+<ul>
+<li><strong>Alia:</strong> Implement the features the client is actually asking for, rather than inventing our own.</li>
+<li><strong>Ravi:</strong> Focus on delivering what the client requests instead of making assumptions about what they want.</li>
+<li><strong>Leon:</strong> Build what the client needs — stay close to their requirements rather than going off on our own.</li>
+</ul>
+<hr>
+<h2>You and Me (#102)</h2>
+<p><strong>Thank you</strong></p>
+<ul>
+<li><strong>Alia:</strong> Ravi is easy to work with and the collaboration has been smooth and enjoyable.</li>
+<li><strong>Ravi:</strong> Alia asks sharp and important questions to the client that really help move things forward.</li>
+<li><strong>Leon:</strong> Both Ravi and Alia give clear explanations that make it easy to stay on the same page.</li>
+</ul>
+<p><strong>My action point</strong></p>
+<ul>
+<li><strong>Alia:</strong> I'll celebrate small wins more, instead of always rushing straight to the next task.</li>
+<li><strong>Ravi:</strong> I'll time-block my day better so I'm not constantly switching between tasks.</li>
+<li><strong>Leon:</strong> I want to become a better listener in discussions and hold back from jumping to solutions too quickly.</li>
+</ul></body></html>
