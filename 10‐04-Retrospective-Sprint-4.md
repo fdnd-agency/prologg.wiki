@@ -73,9 +73,9 @@ Recommend to a colleague? | No — I'd prefer having a clear direction from the 
 </ul>
 <p><strong>Do more of</strong></p>
 <ul>
-<li><strong>Alia:</strong> Implement the features the client is actually asking for, rather than inventing our own.</li>
-<li><strong>Ravi:</strong> Focus on delivering what the client requests instead of making assumptions about what they want.</li>
-<li><strong>Leon:</strong> Build what the client needs — stay close to their requirements rather than going off on our own.</li>
+<li><strong>Alia:</strong> Ask the client what they want so we don't go a different direction</li>
+<li><strong>Ravi:</strong> Ask the client what they want so we don't go a different direction</li>
+<li><strong>Leon:</strong> Ask the client what they want so we don't go a different direction</li>
 </ul>
 <hr>
 <h2>You and Me (#102)</h2>
