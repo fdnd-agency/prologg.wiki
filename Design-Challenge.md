@@ -1,3 +1,4 @@
+# Prologg
 From Underutilized to Empowered
  
 This project focuses on addressing labor exploitation and digital illiteracy. Using digital technology, we help vulnerable groups become more resilient. We use a multidisciplinary approach combining ethics, technology, and education. In participatory workshops and co-creation sessions with diverse stakeholders — including workers and advocates — we gained valuable insights for impactful solutions.
@@ -9,3 +10,8 @@ The findings of the project so far, demonstrate that digital tools and data lite
 Build a web platform helping workers addressing labor exploitation?
  
 Product Owner: Frank Kloos
+
+## Resources
+* [Prototype](https://prologg.netlify.app/)
+* [Project board](https://github.com/orgs/fdnd-agency/projects/101/)
+* [Figma design]() <-- link nog toevoegen
